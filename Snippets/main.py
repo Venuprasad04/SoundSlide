@@ -11,5 +11,4 @@ samplerate=44100,
  blocksize=2048,
  callback=audio_callback
  ):
-     while True:
-            sd.sleep(1000)
+    sd.sleep(5000)
