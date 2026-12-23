@@ -1,6 +1,6 @@
 import sounddevice as sd
 import numpy as np
-THRESHOLD=1.5
+THRESHOLD=0.05
 def audio_callback(indata,frames,times_info,status):
     volume=np.max(np.abs(indata))
     if volume > THRESHOLD:
